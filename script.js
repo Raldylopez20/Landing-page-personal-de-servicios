@@ -520,3 +520,14 @@ if (!isTouch) {
         });
     });
 }
+
+// ============================================================
+// PREVENT MOBILE LONG-PRESS IMAGE SAVE / DRAG ON 3D CARDS
+// ============================================================
+document.querySelectorAll('.pc-card, .project-card').forEach(card => {
+    card.addEventListener('contextmenu', (e) => e.preventDefault());
+    card.addEventListener('dragstart', (e) => e.preventDefault());
+    card.querySelectorAll('img').forEach(img => {
+        img.setAttribute('draggable', 'false');
+    });
+});
