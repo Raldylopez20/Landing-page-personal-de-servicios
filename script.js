@@ -247,6 +247,7 @@ const getCardConfigs = () => {
             { left: '78%', top: '48%', rot:   7, w: Math.round(126 * scale), depth: 0 },
             { left: '26%', top: '86%', rot:  -7, w: Math.round(126 * scale), depth: 0 },
             { left: '54%', top: '87%', rot:   6, w: Math.round(126 * scale), depth: 0 },
+            { left: '44%', top: '12%', rot:   4, w: Math.round(124 * scale), depth: 0 },
         ];
     }
 
@@ -263,7 +264,7 @@ const getCardConfigs = () => {
         { left: '12%', top: '87%', rot:  -5, w: Math.round(146 * scale), depth: 0.80 },
         { left: '9%',  top: '27%', rot:   5, w: Math.round(150 * scale), depth: 0.92 },
 
-        // Right side (9 cards)
+        // Right side (10 cards)
         { left: '84%', top: '9%',  rot:   9, w: Math.round(168 * scale), depth: 1.10 },
         { left: '68%', top: '14%', rot:  -8, w: Math.round(156 * scale), depth: 0.85 },
         { left: '86%', top: '36%', rot:  -6, w: Math.round(178 * scale), depth: 1.45 },
@@ -273,6 +274,7 @@ const getCardConfigs = () => {
         { left: '44%', top: '5%',  rot:  -4, w: Math.round(148 * scale), depth: 0.65 },
         { left: '74%', top: '86%', rot:   6, w: Math.round(146 * scale), depth: 0.80 },
         { left: '78%', top: '23%', rot:  -5, w: Math.round(150 * scale), depth: 0.90 },
+        { left: '76%', top: '56%', rot:   7, w: Math.round(148 * scale), depth: 0.88 },
     ];
 };
 
